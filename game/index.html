@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aurora Ridge — dusk, snowpeak &amp; aurora flight</title>
+<meta name="description" content="A three-mission browser flight game: thread rings over a dusk canyon, slalom snowpeaks in a crosswind squall, then land under the aurora.">
+<style>
+  html,body{margin:0;padding:0;background:#0a0e1e;height:100%;overflow:hidden}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;
+    background:radial-gradient(120% 100% at 50% 0%,#1c2450 0%,#0a0e1e 70%)}
+  canvas{width:min(100vw,160vh);height:min(62.5vw,100vh);display:block;
+    box-shadow:0 24px 90px rgba(0,0,0,.75);border-radius:6px}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800"></canvas></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
